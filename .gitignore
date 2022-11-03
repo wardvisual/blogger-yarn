@@ -28,13 +28,10 @@ lerna-debug.log*
 *.sublime-workspace
 
 # ENVS
-.env
-.env.development
-.env.production
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+config.bat
